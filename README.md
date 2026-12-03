@@ -231,7 +231,9 @@ has a shortcut for each part:
 * **Standard Webhooks signatures**: `webhook-id`, `webhook-timestamp`
   and `webhook-signature`, over the bytes sent, so the libraries of every
   language check them. HMAC-SHA256 (`whsec_`) by default, or Ed25519, the
-  receiver keeping only a public key (`whpk_`).
+  receiver keeping only a public key (`whpk_`). Prefer HMAC: the NSA's
+  advisory of December 2026 flags EdDSA, and Standard Webhooks has no
+  post-quantum signature yet. HMAC-SHA256 is symmetric and unaffected.
 * **Secrets encrypted at rest** (`Kunai.Vault`), prefixed so a secret
   scanner finds one that leaked, and rolled with the old one signing
   beside the new for a day.

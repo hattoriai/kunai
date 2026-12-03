@@ -8,6 +8,10 @@ defmodule Kunai.Secret do
     * `whsk_…` and `whpk_…` - an Ed25519 key pair (`v1a`): Kunai signs with
       the private key, `whsk_`, and the receiver keeps only the public one,
       `whpk_`, which signs nothing.
+
+  Prefer HMAC. The NSA's advisory of December 2026 flags EdDSA among the
+  public-key algorithms to move away from, and Standard Webhooks defines no
+  post-quantum signature yet; HMAC-SHA256 is symmetric and unaffected.
   """
 
   @type kind :: :hmac | :ed25519
