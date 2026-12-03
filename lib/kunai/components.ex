@@ -1174,7 +1174,7 @@ defmodule Kunai.Components do
               <input type="radio" name="signing" value="hmac" checked={@signing != "ed25519"} />
               <span>
                 <span class="kunai-strong">HMAC-SHA256</span>
-                <span class="kunai-muted">{t("A secret the endpoint shares.")}</span>
+                <span class="kunai-muted">{t("A secret the endpoint shares. Recommended.")}</span>
               </span>
             </label>
             <label class="kunai-radio">

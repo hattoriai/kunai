@@ -18,6 +18,8 @@ The core, a REST API and pages, mounted with PhoenixMountable.
 * Text through the app's Gettext backend (`:gettext`), from
   `priv/gettext/kunai.pot`.
 * `mix kunai.gen.live`: Kunai's pages copied into the app, all or some.
+* HMAC is the recommended signing, in the form, the README and
+  `Kunai.Secret`: the NSA's advisory of December 2026 flags EdDSA.
   An endpoint's pages are under `/endpoints/:id`, so that no two routes
   match one path, and an app's route takes over one page only.
 * `Kunai.catalog/0`, `payload/2`, `example_payload/0` and `subscribe/1`:

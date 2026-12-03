@@ -70,7 +70,7 @@ msgid "A new secret signs from now. The old one still signs for a day."
 msgstr ""
 
 #: lib/kunai/components.ex
-msgid "A secret the endpoint shares."
+msgid "A secret the endpoint shares. Recommended."
 msgstr ""
 
 #: lib/kunai/live/endpoint_live.ex
